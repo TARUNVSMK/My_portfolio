@@ -69,7 +69,7 @@ const handleDownloadResume = () => {
   // In a real app, you would point this to your PDF file in the public folder
   // For this example, we simulate a download of a text file as a placeholder
   const link = document.createElement('a');
-  link.href = "images/resume-2025 (4).pdf";
+  link.href = "/images/resume-2025 (4).pdf";
   link.download = `Vegi_Tarun_Resume.pdf`;
   document.body.appendChild(link);
   link.click();
